@@ -9,5 +9,5 @@ public interface ProductoService {
     ProductoDTO update(Integer id, ProductoDTO dto);
     void delete(Integer id);
     ProductoDTO getById(Integer id);
-    Page<ProductoDTO> getAll(String q, Pageable pageable); // q -> filtro por nombre
+    Page<ProductoDTO> getAll(String q, Pageable pageable);
 }

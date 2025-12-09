@@ -33,7 +33,6 @@ public class MovimientoServiceImpl implements MovimientoService {
         Producto producto = productoRepo.findById(dto.getIdProducto())
                 .orElseThrow(() -> new ResourceNotFoundException("Producto no encontrado con id " + dto.getIdProducto()));
 
-        // Aplicar movimiento al stock
         if (dto.getTipo().name().equalsIgnoreCase("entrada")) {
             producto.setStock(producto.getStock() + dto.getCantidad());
         } else {

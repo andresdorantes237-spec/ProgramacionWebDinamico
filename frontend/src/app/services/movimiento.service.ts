@@ -14,7 +14,6 @@ export class MovimientoService {
     return this.http.post<Movimiento>(this.base, mov);
   }
 
-  // Get movements for a given product id
   getByProducto(idProducto: number): Observable<Movimiento[]> {
     return this.http.get<Movimiento[]>(`${this.base}/producto/${idProducto}`);
   }

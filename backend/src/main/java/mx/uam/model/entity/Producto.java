@@ -32,7 +32,6 @@ public class Producto {
 
     public Producto() {}
 
-    // Getters & Setters
     public Integer getIdProducto() { return idProducto; }
     public void setIdProducto(Integer idProducto) { this.idProducto = idProducto; }
 

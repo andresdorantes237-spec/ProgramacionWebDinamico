@@ -23,7 +23,6 @@ public class ProductoDTO {
     @NotNull(message = "La categoría es obligatoria")
     private Integer idCategoria;
 
-    // Getters / Setters
     public Integer getIdProducto() { return idProducto; }
     public void setIdProducto(Integer idProducto) { this.idProducto = idProducto; }
 

@@ -37,7 +37,6 @@ public class MovimientoStock {
         if (fecha == null) fecha = LocalDateTime.now();
     }
 
-    // Getters & Setters
     public Integer getIdMovimiento() { return idMovimiento; }
     public void setIdMovimiento(Integer idMovimiento) { this.idMovimiento = idMovimiento; }
 

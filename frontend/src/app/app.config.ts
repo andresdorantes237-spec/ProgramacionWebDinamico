@@ -11,7 +11,6 @@ export const appConfig: ApplicationConfig = {
     provideZonelessChangeDetection(),
     provideRouter(routes),
     provideClientHydration(withEventReplay()),
-    // Provide HttpClient with fetch API support for better SSR performance
     provideHttpClient(withFetch())
   ]
 };

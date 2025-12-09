@@ -5,7 +5,6 @@ import mx.uam.model.dto.ProductoDTO;
 import mx.uam.model.entity.*;
 public class DtoMapper {
 
-    // Categoria
     public static Categoria toEntity(CategoriaDTO dto) {
         Categoria c = new Categoria();
         c.setNombre(dto.getNombre());
@@ -22,7 +21,6 @@ public class DtoMapper {
         return dto;
     }
 
-    // Producto
     public static Producto toEntity(ProductoDTO dto, Categoria cat) {
         Producto p = new Producto();
         if (dto.getIdProducto() != null) p.setIdProducto(dto.getIdProducto());
@@ -45,7 +43,6 @@ public class DtoMapper {
         return dto;
     }
 
-    // Movimiento
     public static MovimientoStock toEntity(MovimientoDTO dto, Producto producto) {
         MovimientoStock m = new MovimientoStock();
         if (dto.getIdMovimiento() != null) m.setIdMovimiento(dto.getIdMovimiento());

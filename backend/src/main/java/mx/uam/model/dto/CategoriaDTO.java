@@ -13,7 +13,6 @@ public class CategoriaDTO {
 
     private String descripcion;
 
-    // Getters / Setters
     public Integer getIdCategoria() { return idCategoria; }
     public void setIdCategoria(Integer idCategoria) { this.idCategoria = idCategoria; }
 

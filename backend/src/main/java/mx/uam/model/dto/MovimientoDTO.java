@@ -20,7 +20,6 @@ public class MovimientoDTO {
 
     private String descripcion;
 
-    // Getters / Setters
     public Integer getIdMovimiento() { return idMovimiento; }
     public void setIdMovimiento(Integer idMovimiento) { this.idMovimiento = idMovimiento; }
 

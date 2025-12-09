@@ -18,7 +18,6 @@ public class Categoria {
     @Column(columnDefinition = "TEXT")
     private String descripcion;
 
-    // Constructors
     public Categoria() {}
 
     public Categoria(String nombre, String descripcion) {
@@ -26,7 +25,6 @@ public class Categoria {
         this.descripcion = descripcion;
     }
 
-    // Getters & Setters
     public Integer getIdCategoria() { return idCategoria; }
     public void setIdCategoria(Integer idCategoria) { this.idCategoria = idCategoria; }
 
@@ -36,7 +34,6 @@ public class Categoria {
     public String getDescripcion() { return descripcion; }
     public void setDescripcion(String descripcion) { this.descripcion = descripcion; }
 
-    // equals & hashCode
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
