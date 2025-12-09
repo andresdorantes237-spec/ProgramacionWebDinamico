@@ -1,0 +1,13 @@
+.product-list {
+  max-width: 900px;
+  margin: 1rem auto;
+}
+.actions { display:flex; gap:1rem; align-items:center; margin-bottom:1rem; }
+.pill { padding:0.4rem 0.8rem; background:#2b6cb0; color:white; border-radius:6px; text-decoration:none }
+table { width:100%; border-collapse:collapse }
+th, td { padding:0.5rem; border:1px solid #eee; text-align:left }
+td.actions { display:flex; gap:0.25rem; flex-wrap:wrap }
+.btn-edit, .btn-view { padding:0.25rem 0.5rem; background:#4CAF50; color:white; text-decoration:none; border-radius:3px; font-size:0.85rem }
+.btn-view { background:#2196F3 }
+button { padding:0.25rem 0.5rem; background:#f44336; color:white; border:none; border-radius:3px; cursor:pointer; font-size:0.85rem }
+.error { color:darkred }

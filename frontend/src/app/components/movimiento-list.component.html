@@ -1,0 +1,32 @@
+<div class="movimiento-list">
+  <h2>Movimientos de Stock - Producto {{ idProducto }}</h2>
+
+  <div class="actions">
+    <a class="pill" [routerLink]="['/movimientos/new', idProducto]">Crear movimiento</a>
+    <button (click)="load()">Actualizar</button>
+  </div>
+
+  <div *ngIf="loading">Cargando...</div>
+  <div *ngIf="error" class="error">{{ error }}</div>
+
+  <table *ngIf="!loading && movimientos.length">
+    <thead>
+      <tr>
+        <th>Id</th>
+        <th>Tipo</th>
+        <th>Cantidad</th>
+        <th>Descripción</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let m of movimientos">
+        <td>{{ m.idMovimiento }}</td>
+        <td>{{ m.tipo }}</td>
+        <td>{{ m.cantidad }}</td>
+        <td>{{ m.descripcion || '-' }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div *ngIf="!loading && movimientos.length === 0">No hay movimientos</div>
+</div>

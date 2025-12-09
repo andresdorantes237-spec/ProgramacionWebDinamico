@@ -1,0 +1,40 @@
+<div class="product-list">
+  <h2>Productos</h2>
+
+  <div class="actions">
+    <a class="pill" routerLink="/productos/new">Crear producto</a>
+    <button (click)="load()">Actualizar</button>
+  </div>
+
+  <div *ngIf="loading()">Cargando...</div>
+  <div *ngIf="error()" class="error">{{ error() }}</div>
+
+  <table *ngIf="!loading() && productos().length">
+    <thead>
+      <tr>
+        <th>Id</th>
+        <th>Nombre</th>
+        <th>Precio</th>
+        <th>Stock</th>
+        <th>Categoría</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let p of productos()">
+        <td>{{ p.idProducto }}</td>
+        <td>{{ p.nombre }}</td>
+        <td>{{ p.precio | number:'1.2-2' }}</td>
+        <td>{{ p.stock }}</td>
+        <td>{{ p.idCategoria }}</td>
+        <td class="actions">
+          <a [routerLink]="['/productos', p.idProducto, 'edit']" class="btn-edit">Editar</a>
+          <a [routerLink]="['/movimientos', p.idProducto]" class="btn-view">Movimientos</a>
+          <button (click)="deleteProducto(p.idProducto)">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div *ngIf="!loading() && productos().length === 0">No hay productos</div>
+</div>

@@ -1,0 +1,35 @@
+@startuml
+skinparam handwritten true
+skinparam style strict
+
+entity Categorias {
+    * **id_categoria** (PK)
+    --
+    nombre
+    descripcion
+}
+
+entity Productos {
+    * **id_producto** (PK)
+    --
+    nombre
+    descripcion
+    precio
+    stock
+    **id_categoria** (FK)
+}
+
+entity Movimientos_Stock {
+    * **id_movimiento** (PK)
+    --
+    **id_producto** (FK)
+    tipo (entrada/salida)
+    cantidad
+    fecha
+    descripcion
+}
+
+Categorias "1" -- "n" Productos : contiene
+Productos "1" -- "n" Movimientos_Stock : tiene
+
+@enduml

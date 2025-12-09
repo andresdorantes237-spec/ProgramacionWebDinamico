@@ -1,0 +1,35 @@
+<div class="category-list">
+  <h2>Categorías</h2>
+
+  <div class="actions">
+    <a class="pill" routerLink="/categorias/new">Crear categoría</a>
+    <button (click)="load()">Actualizar</button>
+  </div>
+
+  <div *ngIf="loading()">Cargando...</div>
+  <div *ngIf="error()" class="error">{{ error() }}</div>
+
+  <table *ngIf="!loading() && categorias().length">
+    <thead>
+      <tr>
+        <th>Id</th>
+        <th>Nombre</th>
+        <th>Descripción</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let c of categorias()">
+        <td>{{ c.idCategoria }}</td>
+        <td>{{ c.nombre }}</td>
+        <td>{{ c.descripcion || '-' }}</td>
+        <td class="actions">
+          <a [routerLink]="['/categorias', c.idCategoria, 'edit']" class="btn-edit">Editar</a>
+          <button (click)="deleteCategoria(c.idCategoria)">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div *ngIf="!loading() && categorias().length === 0">No hay categorías</div>
+</div>

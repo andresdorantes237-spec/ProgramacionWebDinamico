@@ -1,0 +1,23 @@
+<div class="category-edit">
+  <h2>Editar Categoría</h2>
+
+  <div *ngIf="loading">Cargando...</div>
+  <div *ngIf="error" class="error">{{ error }}</div>
+
+  <form *ngIf="model && !loading" (ngSubmit)="submit()">
+    <label>
+      Nombre
+      <input name="nombre" [(ngModel)]="model.nombre" required />
+    </label>
+
+    <label>
+      Descripción
+      <textarea name="descripcion" [(ngModel)]="model.descripcion"></textarea>
+    </label>
+
+    <div class="actions">
+      <button type="submit" [disabled]="saving">Guardar</button>
+      <a routerLink="/categorias">Cancelar</a>
+    </div>
+  </form>
+</div>

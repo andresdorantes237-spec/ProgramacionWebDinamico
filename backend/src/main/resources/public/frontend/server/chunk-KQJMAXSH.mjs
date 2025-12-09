@@ -1,0 +1,2 @@
+import './polyfills.server.mjs';
+import{a as n}from"./chunk-5RL4KNGG.mjs";import{Wa as r,g as i,j as e}from"./chunk-BEAMNF27.mjs";var m=class o{constructor(t){this.http=t}base=`${n}/movimientos`;create(t){return this.http.post(this.base,t)}getByProducto(t){return this.http.get(`${this.base}/producto/${t}`)}static \u0275fac=function(a){return new(a||o)(e(r))};static \u0275prov=i({token:o,factory:o.\u0275fac,providedIn:"root"})};export{m as a};
