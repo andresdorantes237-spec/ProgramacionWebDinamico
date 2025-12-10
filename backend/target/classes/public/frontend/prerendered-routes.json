@@ -1,0 +1,9 @@
+{
+  "routes": {
+    "/": {},
+    "/categorias": {},
+    "/categorias/new": {},
+    "/productos": {},
+    "/productos/new": {}
+  }
+}
